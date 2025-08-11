@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoundItAMA - Lost & Found System for Academic Research</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    .hero-gradient {
+      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    }
+    
+    .item-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.8s ease-in-out;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md fixed w-full z-10">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center space-x-2">
+          <img src="https://placehold.co/40x40" alt="FoundItAMA logo - A stylized magnifying glass with a blue gradient and the letter F inside" class="h-8 w-8">
+          <span class="text-blue-600 font-bold text-xl">FoundIt<span class="text-blue-800">AMA</span></span>
+        </div>
+        <div class="hidden md:flex space-x-8">
+          <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium">Home</a>
+          <a href="#report" class="text-gray-700 hover:text-blue-600 font-medium">Report Item</a>
+          <a href="#browse" class="text-gray-700 hover:text-blue-600 font-medium">Browse Found</a>
+          <a href="#research" class="text-gray-700 hover:text-blue-600 font-medium">Research</a>
+        </div>
+        <button class="md:hidden text-gray-700">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-gradient text-white pt-20 pb-16 md:pt-24 md:pb-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="space-y-6">
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight max-w-lg fade-in">
+            Reconnecting Campus Communities Through FoundItAMA
+          </h1>
+          <p class="text-xl opacity-90 max-w-lg fade-in">
+            A research-based lost and found system designed to study patterns of lost item recovery in academic environments.
+          </p>
+          <div class="flex space-x-4 fade-in">
+            <a href="#report" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition duration-300">
+              Report Lost Item
+            </a>
+            <a href="#browse" class="bg-blue-800 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-900 transition duration-300">
+              View Found Items
+            </a>
+          </div>
+        </div>
+        <div class="fade-in">
+          <img src="https://placehold.co/600x400" alt="Illustration of a university campus with students and various lost items - backpacks, water bottles, and notebooks floating above the ground with question marks" class="rounded-lg shadow-xl w-full">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">How FoundItAMA Works</h2>
+        <p class="text-gray-600 max-w-3xl mx-auto">
+          Our platform bridges the gap between lost items and their owners while collecting valuable data for academic research.
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+          <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-3 text-gray-800">Report a Lost Item</h3>
+          <p class="text-gray-600">
+            Submit details about your lost item including category, location, and time. Our system logs this data anonymously for research.
+          </p>
+        </div>
+        
+        <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+          <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-3 text-gray-800">Browse Found Items</h3>
+          <p class="text-gray-600">
+            Search through items found on campus. Our system uses categorization and filters to help you find your belongings.
+          </p>
+        </div>
+        
+        <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition duration-300">
+          <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-3 text-gray-800">Claim & Data Collection</h3>
+          <p class="text-gray-600">
+            Verify ownership of found items. Our research tracks recovery rates and patterns to understand campus behavior.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Report Lost Item Section -->
+  <section id="report" class="py-16 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-xl shadow-md overflow-hidden p-6 sm:p-8">
+        <h2 class="text-2xl font-bold text-center text-gray-800 mb-8">Report a Lost Item</h2>
+        <form id="lostItemForm" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label for="itemName" class="block text-sm font-medium text-gray-700 mb-1">Item Name</label>
+              <input type="text" id="itemName" name="itemName" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+            </div>
+            
+            <div>
+              <label for="category" class="block text-sm font-medium text-gray-700 mb-1">Category</label>
+              <select id="category" name="category" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+                <option value="" disabled selected>Select a category</option>
+                <option value="electronics">Electronics</option>
+                <option value="clothing">Clothing</option>
+                <option value="books">Books & Notes</option>
+                <option value="accessories">Accessories</option>
+                <option value="wallet">Wallet/Purse</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            
+            <div>
+              <label for="lostDate" class="block text-sm font-medium text-gray-700 mb-1">Date Lost</label>
+              <input type="date" id="lostDate" name="lostDate" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+            </div>
+            
+            <div>
+              <label for="location" class="block text-sm font-medium text-gray-700 mb-1">Location</label>
+              <select id="location" name="location" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+                <option value="" disabled selected>Select location</option>
+                <option value="library">Library</option>
+                <option value="cafeteria">Cafeteria</option>
+                <option value="classroom">Classroom</option>
+                <option value="dormitory">Dormitory</option>
+                <option value="sports">Sports Complex</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+          
+          <div>
+            <label for="description" class="block text-sm font-medium text-gray-700 mb-1">Description</label>
+            <textarea id="description" name="description" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300" placeholder="Provide specific details about your lost item (color, brand, distinctive features)"></textarea>
+          </div>
+          
+          <div class="flex items-center">
+            <input id="consent" name="consent" type="checkbox" required class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+            <label for="consent" class="ml-2 block text-sm text-gray-700">
+              I consent to have my data used anonymously for academic research purposes
+            </label>
+          </div>
+          
+          <div class="pt-2">
+            <button type="submit" class="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-medium hover:bg-blue-700 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+              Submit Lost Item Report
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Browse Found Items -->
+  <section id="browse" class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center mb-10">
+        <h2 class="text-3xl font-bold text-gray-800 mb-4 md:mb-0">Recently Found Items</h2>
+        <div class="flex space-x-3">
+          <select id="filterCategory" class="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="clothing">Clothing</option>
+            <option value="books">Books</option>
+            <option value="accessories">Accessories</option>
+          </select>
+          <select id="filterLocation" class="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+            <option value="all">All Locations</option>
+            <option value="library">Library</option>
+            <option value="cafeteria">Cafeteria</option>
+            <option value="classroom">Classroom</option>
+          </select>
+          <input type="text" id="searchItems" placeholder="Search items..." class="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+        </div>
+      </div>
+      
+      <div id="itemsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Sample items will be loaded here via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Information -->
+  <section id="research" class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Academic Research Behind FoundItAMA</h2>
+        <p class="text-gray-600 max-w-3xl mx-auto">
+          This platform serves as a data collection tool for studying patterns of lost and found items in academic environments.
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <img src="https://placehold.co/600x400" alt="Data visualization showing patterns of lost items with bar charts and heatmaps of campus hotspots for lost items" class="rounded-lg shadow-lg w-full">
+        </div>
+        <div class="space-y-6">
+          <div class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="text-xl font-semibold mb-3 text-blue-600">Research Objectives</h3>
+            <p class="text-gray-700">
+              Our study aims to analyze the most commonly lost items on campus, identify high-risk locations, and understand recovery patterns. This data helps improve campus design and student support services.
+            </p>
+          </div>
+          
+          <div class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="text-xl font-semibold mb-3 text-blue-600">Data Privacy</h3>
+            <p class="text-gray-700">
+              All collected data is anonymized and aggregated for research purposes. Personal identifiers are removed, and participation is voluntary with informed consent.
+            </p>
+          </div>
+          
+          <div class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="text-xl font-semibold mb-3 text-blue-600">Expected Outcomes</h3>
+            <p class="text-gray-700">
+              We anticipate identifying patterns that can lead to better campus infrastructure planning, improved lost-and-found systems, and insights into student behaviors regarding personal belongings.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Collaboration -->
+  <section class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-blue-50 rounded-xl p-8 sm:p-10">
+        <h2 class="text-2xl font-bold text-center text-gray-800 mb-2">Interested in Collaborating?</h2>
+        <p class="text-center text-gray-600 mb-8">
+          For research collaborations or questions about the study, please contact us
+        </p>
+        
+        <form class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label for="contactName" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+              <input type="text" id="contactName" name="contactName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+            </div>
+            
+            <div>
+              <label for="contactEmail" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+              <input type="email" id="contactEmail" name="contactEmail" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+            </div>
+          </div>
+          
+          <div>
+            <label for="contactSubject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+            <input type="text" id="contactSubject" name="contactSubject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300">
+          </div>
+          
+          <div>
+            <label for="contactMessage" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+            <textarea id="contactMessage" name="contactMessage" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-300"></textarea>
+          </div>
+          
+          <div class="pt-2">
+            <button type="submit" class="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-medium hover:bg-blue-700 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+              Send Message
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <img src="https://placehold.co/30x30" alt="FoundItAMA small logo - A mini version of the magnifying glass icon" class="h-6 w-6">
+            <span class="text-white font-bold text-lg">FoundIt<span class="text-blue-400">AMA</span></span>
+          </div>
+          <p class="text-gray-400 text-sm">
+            A research-based lost and found system for academic institutions, helping reunite owners with lost items while collecting data for behavioral research.
+          </p>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#home" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+            <li><a href="#report" class="text-gray-400 hover:text-white transition duration-300">Report Lost Item</a></li>
+            <li><a href="#browse" class="text-gray-400 hover:text-white transition duration-300">Browse Found Items</a></li>
+            <li><a href="#research" class="text-gray-400 hover:text-white transition duration-300">Research Information</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Research</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Methodology</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Data Privacy</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Publications</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Collaborate</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Connect</h3>
+          <div class="flex space-x-4 mb-4">
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+          </div>
+          <p class="text-gray-400 text-sm">
+            © 2023 FoundItAMA Research Project. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Sample data for found items (in a real app, this would come from a database)
+    const foundItems = [
+      {
+        id: 1,
+        name: "Black Wireless Headphones",
+        category: "electronics",
+        location: "library",
+        dateFound: "2023-05-15",
+        image: "https://placehold.co/400x300",
+        description: "Found near the study desks on the second floor of the library. Brand appears to be Sony."
+      },
+      {
+        id: 2,
+        name: "Blue Water Bottle",
+        category: "accessories",
+        location: "cafeteria",
+        dateFound: "2023-05-14",
+        image: "https://placehold.co/400x300",
+        description: "Hydro Flask water bottle left in the cafeteria. Has several stickers on it."
+      },
+      {
+        id: 3,
+        name: "Calculus Textbook",
+        category: "books",
+        location: "classroom",
+        dateFound: "2023-05-13",
+        image: "https://placehold.co/400x300",
+        description: "Left in classroom 204. Has notes written in margins."
+      },
+      {
+        id: 4,
+        name: "Women's Black Jacket",
+        category: "clothing",
+        location: "library",
+        dateFound: "2023-05-12",
+        image: "https://placehold.co/400x300",
+        description: "Lightweight black jacket left on a chair near the library entrance."
+      },
+      {
+        id: 5,
+        name: "Apple Watch",
+        category: "electronics",
+        location: "sports",
+        dateFound: "2023-05-11",
+        image: "https://placehold.co/400x300",
+        description: "Found in the locker room of the sports complex. Series 6 with a black sport band."
+      },
+      {
+        id: 6,
+        name: "Umbrella with Polka Dots",
+        category: "accessories",
+        location: "dormitory",
+        dateFound: "2023-05-10",
+        image: "https://placehold.co/400x300",
+        description: "Left in the hallway of Johnson Hall dormitory."
+      }
+    ];
+
+    // DOM Elements
+    const itemsContainer = document.getElementById('itemsContainer');
+    const filterCategory = document.getElementById('filterCategory');
+    const filterLocation = document.getElementById('filterLocation');
+    const searchItems = document.getElementById('searchItems');
+    const lostItemForm = document.getElementById('lostItemForm');
+
+    // Display all items initially
+    displayItems(foundItems);
+
+    // Event listeners for filters and search
+    filterCategory.addEventListener('change', filterItems);
+    filterLocation.addEventListener('change', filterItems);
+    searchItems.addEventListener('input', filterItems);
+
+    // Form submission
+    lostItemForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for reporting your lost item. This data will help with our research. We will notify you if your item is found.');
+      lostItemForm.reset();
+    });
+
+    // Function to display items
+    function displayItems(items) {
+      itemsContainer.innerHTML = '';
+      
+      if (items.length === 0) {
+        itemsContainer.innerHTML = '<p class="text-gray-500 col-span-3 text-center py-10">No items found matching your criteria.</p>';
+        return;
+      }
+      
+      items.forEach(item => {
+        const itemElement = document.createElement('div');
+        itemElement.className = 'bg-white rounded-xl overflow-hidden shadow-md item-card transition duration-300 hover:cursor-pointer';
+        itemElement.innerHTML = `
+          <div class="h-48 overflow-hidden">
+            <img src="${item.image}" alt="${item.description}" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-start">
+              <h3 class="text-lg font-semibold text-gray-800">${item.name}</h3>
+              <span class="inline-block px-2 py-1 text-xs font-semibold rounded-full ${getCategoryColor(item.category)}">
+                ${item.category.charAt(0).toUpperCase() + item.category.slice(1)}
+              </span>
+            </div>
+            <div class="mt-3 flex items-center text-sm text-gray-500">
+              <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              </svg>
+              ${item.location.charAt(0).toUpperCase() + item.location.slice(1)}
+            </div>
+           
